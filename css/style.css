@@ -1,0 +1,54 @@
+/* 设置整个页面的基本样式 */
+body {
+    font-family: 'Arial', 'Microsoft YaHei', sans-serif; /* 设置字体 */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+    max-width: 800px; /* 限制页面最大宽度，便于阅读 */
+    margin: 0 auto; /* 使页面居中 */
+}
+
+/* 标题样式 */
+header h1 {
+    color: #2c3e50;
+    text-align: center;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+/* 主内容区样式 */
+main {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+/* 按钮样式 */
+button {
+    background-color: #3498db; /* 蓝色背景 */
+    color: white; /* 白色文字 */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer; /* 鼠标悬停时变成手型 */
+    font-size: 16px;
+    display: block; /* 让按钮单独占一行 */
+    margin: 10px auto; /* 居中 */
+}
+
+/* 按钮在鼠标悬停时的样式 */
+button:hover {
+    background-color: #2980b9; /* 深蓝色 */
+}
+
+/* 页脚样式 */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
